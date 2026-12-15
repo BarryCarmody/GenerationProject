@@ -1,3 +1,2 @@
-test = "hello"
+from cake import Cake
 
-print(test)
