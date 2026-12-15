@@ -6,3 +6,6 @@ class Cake:
         self.stock = stock
         self.description =description
         self.size = size
+
+
+    
