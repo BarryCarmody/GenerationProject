@@ -11,12 +11,14 @@ class Cake:
         self.size = size
 
     def details(self):
-        print(self.name)
-        print(self.price)
-        print(self.ingredients)
-        print(self.stock)
-        print(self.description)
-        print(self.size)
+        print("Cake Details: ")
+        print("-------------")
+        print("Cake name: ",self.name)
+        print("Description: ",self.description)
+        print("Price : ",self.price)
+        print("Ingredients: ",self.ingredients)
+        print("No. of cakes available: ",self.stock)
+        print("Size: ",self.size)
 
 
 
