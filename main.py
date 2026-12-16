@@ -75,7 +75,6 @@ def begin_purchase(menu: Menu, order: Order , cakes: dict[Cake]):
 
     order.save_to_txt()
     print("Thank you for coming to Cake & Code")
-    print("Please find your receipt at order.txt")
 
 
 
