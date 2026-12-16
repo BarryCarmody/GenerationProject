@@ -6,6 +6,7 @@ class Menu:
     def __init__(self):
         self.cakes=[]
         self.i=1
+        self.i=1
 
     #Method to add cakes in a list
     def add_cakes(self,cake):
@@ -24,4 +25,3 @@ class Menu:
 
 
 
-    
