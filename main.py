@@ -14,7 +14,7 @@ def begin_purchase(menu: Menu, order: Order , cakes: dict[Cake]):
 
 
     action = input("Enter: ")
-    while action != "c":
+    while action.lower() != "c":
 
         if action.lower() == "m":
             menu.display_menu()
@@ -32,7 +32,7 @@ def begin_purchase(menu: Menu, order: Order , cakes: dict[Cake]):
                 print("What cake would you like to order? [Enter 1 - 5 or q to quit]")
                 ordered_cake = input("Enter: ")
 
-            if ordered_cake != "q":
+            if ordered_cake.lower() != "q":
                 order.place(menu.cakes[int(ordered_cake) - 1])
 
         
