@@ -31,7 +31,7 @@ class Order:
         for cake in self.items:
             file.write(cake.name + " - €" + str(cake.price) + "\n")
         if self.discount > 0:
-            print(f"Discount {self.discount}%")
+            file.write(f"Discount {self.discount}%")
         file.write("Total: €" + str(round(self.total(), 2)) + "\n")
         file.close()
         print("Order saved to order.txt")
