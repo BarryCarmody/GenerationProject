@@ -22,3 +22,4 @@ class Menu:
             print("Description: ",item.description)
             print("----------------")
             self.i+=1
+        self.i=1
