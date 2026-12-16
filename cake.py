@@ -10,6 +10,15 @@ class Cake:
         self.description = description
         self.size = size
 
+    def details(self):
+        print(self.name)
+        print(self.price)
+        print(self.ingredients)
+        print(self.stock)
+        print(self.description)
+        print(self.size)
+
+
 
 # Create an object outside the class
 
@@ -51,16 +60,16 @@ cakes = {
 
 # Test all cake objects
 
-if __name__ == "__main__":
-    for key, cake in cakes.items():
-        print(f"\nCake Number: {key}")
-        print(cake.name)
-        print(cake.price)
-        print(cake.ingredients)
-        print(cake.stock)
-        print(cake.description)
-        print(cake.size)
-####
+# # if __name__ == "__main__":
+# #     for key, cake in cakes.items():
+#         print(f"\nCake Number: {key}")
+#         print(cake.name)
+#         print(cake.price)
+#         print(cake.ingredients)
+#         print(cake.stock)
+#         print(cake.description)
+#         print(cake.size)
+# ####
    
         
 

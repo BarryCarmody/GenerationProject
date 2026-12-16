@@ -1,33 +1,33 @@
 
-#from cake import Cake
+from cake import Cake
 
 class Menu:
     def __init__(self):
         self.cakes=[]
-        i=1
+        self.i=1
 
     #Method to add cakes in a list
     def add_cakes(self,cake):
         self.cakes.append(cake)
-        print("Testing:",self.cakes)
+        # print("Testing:",self.cakes)
 
     def display_menu(self):
 
         print("-----Cake Shop Menu-----")
         
         for item in self.cakes:
-            print(i+". Cake name: "+self.cakes[0])
-            print("Price: ",self.cakes[1])
-            print("Description: ",self.cakes[4])
+            print(str(self.i) +". Cake name: "+item.name)
+            print("Price: ", item.price)
+            print("Description: ",item.description)
             print("----------------")
-            i+=1
+            self.i+=1
 
-    def view_add_details(self):
-        print("Additional details of ",self.cakes[0],":")
-        print("-----------------------------------")
-        print("Ingredients list: ",self.cakes[2])
-        print("Size: ",self.cakes[5])
-        print("No. of cakes available: ",self.cakes[3])
+    # def view_add_details(self):
+    #     print("Additional details of ",self.cakes.,":")
+    #     print("-----------------------------------")
+    #     print("Ingredients list: ",self.cakes[2])
+    #     print("Size: ",self.cakes[5])
+    #     print("No. of cakes available: ",self.cakes[3])
 
 
 

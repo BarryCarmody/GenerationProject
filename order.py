@@ -11,7 +11,7 @@ class Order:
         total = 0
         for cake in self.items:
             total += cake.price
-        return total - total * self.discount / 100
+        return float(total - total * self.discount / 100)
 
     def apply_discount(self, percent):
         self.discount = percent
@@ -21,6 +21,9 @@ class Order:
         print("\n--- Your Order ---")
         for cake in self.items:
             print(cake.name, "- €" + str(cake.price))
+
+        if self.discount > 0:
+            print(f"Discount {self.discount}%")
         print("Total: €" + str(round(self.total(), 2)))
 
     def save_to_txt(self):
