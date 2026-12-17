@@ -73,6 +73,12 @@ There are five cakes on the menu. Use the number in the first column whenever th
 
 > **Allergy note:** The ingredients listed are prototype data and should not be treated as verified allergen information. The Vanilla Cake is described as eggless in the program.
 
+<img src="img/Black_Forest_cake.jpg" width="200" />
+<img src="img/Cheesecake.jpg" width="200" />
+<img src="img/Choco_cake.jpg" width="200" />
+<img src="img/Sponge_cake.jpg" width="200" />
+<img src="img/Vanilla_cake.jpg" width="200" />
+
 ## 6. Step by step
 
 ### 6.1 View the menu
