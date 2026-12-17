@@ -2,6 +2,10 @@ class Order:
     def __init__(self):
         self.items = []
         self.discount = 0  # percent
+        self.online_items=[]
+        self.cnt=0
+        self.total_cnt=0
+        self.delivery_fee=0
 
     def place(self, cake):
         self.items.append(cake)
@@ -35,3 +39,31 @@ class Order:
         file.write("Total: €" + str(round(self.total(), 2)) + "\n")
         file.close()
         print("Order saved to order.txt")
+
+#Online order functionalies
+    def place_onl_order(self,cake):
+        self.online_items.append(cake)
+        self.cnt+=1
+        print("----Items added to the cart---")
+        self.total_cnt =self.cnt
+        return self.total_cnt      #to print how many items are added ,need loop?
+
+    def display_onl_order(self):  
+        print("\n--- Your Order ---") 
+        for cake in self.online_items:
+            print(cake.name, "- €" + str(cake.price))
+        
+
+    def payment(self,item_get):
+        self.total_price = 0
+        for cake in self.online_items:
+            self.total_price += cake.price
+        if item_get.lower() == 'h':
+            self.delivery_fee +=2
+            self.total_price +=self.delivery_fee
+        print("Delivery fee: ",self.delivery_fee)
+        print("Total price: ",self.total_price)
+
+        
+   
+
