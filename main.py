@@ -4,6 +4,7 @@ from menu import Menu
 
 def begin_purchase(menu: Menu, order: Order , cakes: dict[Cake]):
 
+
     for key, cake in cakes.items():
         menu.add_cakes(cake)
 
@@ -69,8 +70,14 @@ def begin_purchase(menu: Menu, order: Order , cakes: dict[Cake]):
         elif action.lower() == "r":
             order.display()
 
+        #added by Eswari
+        elif action.lower()  =='e':
+            new_cake=menu.add_additional_cakes()
+            menu.add_cakes(new_cake)
+        #done
+            
         print("Please select an option below")
-        print("Display Menu [M] | Order Cake [O] | Cake Details [D] | Review Order [R] | Apply Discount [A] | Checkout [C]")
+        print("Display Menu [M] | Order Cake [O] | Cake Details [D] | Review Order [R] | Apply Discount [A] | Checkout [C] | additional [e]")
         action = input("Enter: ")
 
     order.save_to_txt()
@@ -79,4 +86,7 @@ def begin_purchase(menu: Menu, order: Order , cakes: dict[Cake]):
 
 
 begin_purchase(Menu(), Order(), cakes)
+
+
+
 
