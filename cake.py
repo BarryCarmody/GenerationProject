@@ -62,13 +62,46 @@ cakes = {
 
 # Test all cake objects
 
-# # if __name__ == "__main__":
+if __name__ == "__main__":
+    employee_pin = "3769"
+    entered_pin = input("Enter employee PIN:")
+
+    if entered_pin == employee_pin:
+        print("Access granted")
+
+        for key, cake in cakes.items():
+            print(key,cake.name, cake.stock)
+
+        selected_cake = int(input("Enter your cake number: "))
+
+    if selected_cake in cakes:
+        cake = cakes[selected_cake]
+        print("Current Stock:", cake.stock)
+# New section stars here
+    action = input("Would you like to add or remove cakes? ").lower()
+    if action == "add":
+        additional_stock =int(input("How many cakes would you like to add: "))
+        cake.stock = cake.stock + additional_stock
+
+    elif action == "remove":
+        removed_stock = int(input("How many cakes would you like to remove? "))
+        cake.stock =cake.stock - removed_stock
+
+        cake.stock += int(input("Would you like to add more cakes? Enter quantity or 0: "))
+        print("Updated Stock:", cake.stock)
+
+    else:
+        print("Invalid cake selection")
+
+else:
+    print("Access denied")
+    
 # #     for key, cake in cakes.items():
 #         print(f"\nCake Number: {key}")
 #         print(cake.name)
 #         print(cake.price)
 #         print(cake.ingredients)
-#         print(cake.stock)
+#print(cake.stock)
 #         print(cake.description)
 #         print(cake.size)
 # ####
