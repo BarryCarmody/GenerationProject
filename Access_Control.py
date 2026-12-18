@@ -27,4 +27,3 @@ def employee_login():
     print("Too many failed attempts. Return to main menu.")
     return False
         
-employee_login()
